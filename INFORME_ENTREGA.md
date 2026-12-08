@@ -1,16 +1,32 @@
 # Informe individual — Panel descriptivo de indicadores macroeconómicos
 
-**Autor/a:** [completar]  
-**Fecha:** [completar]  
+**Autor/a:** [Hugo de la Torre Gil]  
+**Fecha:** [08/12/2026]  
 **Versión de los datos:** `datos/datos.csv`
 
 ## 1. Problema de negocio
 
-[Define la pregunta y quién usaría el informe.]
+El informe está dirigido a un observatorio económico, este se usará para analizar la evolución historica de la población, el desempleo en esta, la duración media de desempleo, su tasa de ahorro y el gasto de consumo. El marco temporal abarca desde Julio de 1967 hasta Abril de 2015.
 
 ## 2. Unidad de observación y alcance
 
-[Describe qué representa una fila y qué conclusiones NO permite.]
+ Cada fila (unidad de observación) representa un mes del calendario con indicadores macroeconómicos a nivel nacional en Estados Unidos. Como limitación, estos datos no muestran encuestas individuales y simplemente son datos históricos lo cual no nos permite hacer predicciones futuras ni análisis a tiempo real
+
+ ### Tipos de datos:
+ Las fechas se leen como texto (str), y el resto de variables como números, ya sean enteros o no, no hay ningun valor nulo dentro de las 574 filas.
+
+ ### Unidades de medida:
+
+ #### pce:
+ miles de millones de dólares estadounidenses
+ #### pop:
+ miles de personas
+ #### psavert:
+ porcentaje de la tasa de ahorro por persona
+ #### uempmed:
+ media de desempleo, en semanas
+ #### unemploy:
+ numero de desempleados, en miles de personas 
 
 ## 3. Calidad de datos
 
